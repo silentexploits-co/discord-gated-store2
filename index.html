@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Silent Exploits Store</title>
+  <script src="script.js" defer></script>
+  <style>
+    body { font-family: Arial; text-align: center; margin-top: 50px; }
+    button { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+    #checkout { display: none; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Welcome to Silent Exploits Store</h1>
+  <p>Please login with Discord to continue:</p>
+  <button id="login">Login with Discord</button>
+
+  <div id="checkout">
+    <p>✅ Verified! You can now purchase:</p>
+    <a href="https://silent-exploits.sellhub.cx/payment/" target="_blank">
+      <button>Go to Checkout</button>
+    </a>
+  </div>
+
+  <div id="not-verified" style="display:none; margin-top:20px;">
+    <p>⚠️ You must join our Discord server to purchase:</p>
+    <a href="https://discord.gg/PFVSauqenr" target="_blank">
+      <button>Join Discord</button>
+    </a>
+  </div>
+</body>
+</html>
